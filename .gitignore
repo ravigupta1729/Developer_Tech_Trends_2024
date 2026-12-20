@@ -1,0 +1,14 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large raw / intermediate data dumps
+*.csv
+*.xlsx
+*.json
+!sample_*.csv
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
