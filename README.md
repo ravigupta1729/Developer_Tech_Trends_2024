@@ -54,3 +54,7 @@ Developer_Tech_Trends_2024/
 | Page 1 | Page 2 | Page 3 | Page 4 |
 | :---: | :---: | :---: | :---: |
 | ![Cognos 1](assets/cognos_page_1.png) | ![Cognos 2](assets/cognos_page_2.png) | ![Cognos 3](assets/cognos_page_3.png) | ![Cognos 4](assets/cognos_page_4.png) |
+
+## Live Dashboard
+
+* Google Looker Studio: https://datastudio.google.com/s/vnVgAu4ahwk
