@@ -10,7 +10,6 @@
 * **Looker Studio Export (PDF):** [dashboards/Looker_Studio_Tech_Survey_Dashboard.pdf](dashboards/Looker_Studio_Tech_Survey_Dashboard.pdf)
 * **IBM Cognos Analytics Export (PDF):** [dashboards/Cognos_Tech_Survey_Dashboard.pdf](dashboards/Cognos_Tech_Survey_Dashboard.pdf)
 * **Capstone Report (PDF):** [reports/Developer_Tech_Trends_2024_Capstone_Report.pdf](reports/Developer_Tech_Trends_2024_Capstone_Report.pdf)
-* **Capstone Report (Editable PPTX):** [reports/Developer_Tech_Trends_2024_Capstone_Report.pptx](reports/Developer_Tech_Trends_2024_Capstone_Report.pptx)
 * **Cleaned Google Colab Notebook:** [notebooks/IBM_Data_Analyst_Capstone_Project.ipynb](notebooks/IBM_Data_Analyst_Capstone_Project.ipynb)
 
 ## Headline Metrics
@@ -40,7 +39,6 @@ Developer_Tech_Trends_2024/
 │   └── IBM_Data_Analyst_Capstone_Project.ipynb
 └── reports/
     ├── Developer_Tech_Trends_2024_Capstone_Report.pdf
-    └── Developer_Tech_Trends_2024_Capstone_Report.pptx
 ```
 
 ## Dashboard Gallery
